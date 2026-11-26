@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ahmed Ali — Philosopher, Author, and Educator",
   description:
-    "Academic portfolio of Ahmed Ali: BA Philosophy (Alexandria University), PGDE (Al-Azhar University), Research Assistant at Emory University, author of \"Depth of Knowledge\" (2026), Member of the British Philosophical Association, bilingual Arabic/English philosopher working across Western and Islamic intellectual traditions.",
+    "Academic portfolio of Ahmed Ali: BA Philosophy (Alexandria University), PGDE (Al-Azhar University), Research Assistant at Emory University (USA), author of \"Depth of Knowledge\" (2026), Member of the British Philosophical Association, bilingual Arabic/English philosopher working across Western and Islamic intellectual traditions.",
   keywords: [
     "Ahmed Ali",
     "Ahmed Ali philosopher",
