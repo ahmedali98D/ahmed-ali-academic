@@ -510,6 +510,47 @@ export default function Home() {
             </motion.div>
 
             <motion.div variants={fadeInUp} className="space-y-4">
+              {/* Academic Partner and Curriculum Designer — PCLICK, Inc. */}
+              <div className="glass-card rounded-2xl p-5 md:p-6">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-1 mb-2">
+                  <h4 className="text-base md:text-lg font-semibold text-white/90">
+                    Academic Partner and Curriculum Designer
+                  </h4>
+                  <span className="text-xs text-white/40 font-mono">Oct 2026 – Present</span>
+                </div>
+                <p className="text-sm text-white/50 mb-3">Panglao Creative Learning and Interactive Center for Kids, Inc. (PCLICK, Inc.)</p>
+                <ul className="space-y-1.5 text-sm text-white/60">
+                  <li className="flex items-start gap-2">
+                    <span className="text-amber-400 mt-1 flex-shrink-0">·</span>
+                    <span>Conceived and sole-authored Shining Steps, an eleven-level (L0–L10) ESL fluency ladder curriculum for young learners, integrating graded lesson books, visual story assets, gamified progression and a six-criterion speaking rubric; partnership formalized through a signed Memorandum of Agreement.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-amber-400 mt-1 flex-shrink-0">·</span>
+                    <span>Designed and shipped the curriculum&apos;s companion digital assessment platform as a solo full-stack build (Next.js, TypeScript, Prisma, PostgreSQL, Vercel), featuring a server-side adaptive placement engine, automated writing scores with teacher review queues, one-on-one speaking assessment kits, class roster management and gamified learner dashboards; verified by 62/62 passing automated end-to-end tests.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-amber-400 mt-1 flex-shrink-0">·</span>
+                    <span>Authored the complete teacher enablement suite: a teacher training booklet, screenshot-based platform guides for teachers, students and parents, and credential and class-code onboarding for teaching staff.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-amber-400 mt-1 flex-shrink-0">·</span>
+                    <span>Conceived and designed the complete curriculum of From Routine to Learning Design, an eight-module teacher training programme for Kindergarten to Grade 3 educators, grounded in Bloom&apos;s Taxonomy, Webb&apos;s Depth of Knowledge, Marzano&apos;s New Taxonomy and Understanding by Design, and aligned to DepEd standards.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-amber-400 mt-1 flex-shrink-0">·</span>
+                    <span>Guide each participating teacher to produce a 16-point lesson plan, a cognitive depth audit and a five-question formative assessment using Plickers, rubric-evaluated and closed with a peer-reviewed final lesson plan.</span>
+                  </li>
+                </ul>
+                <a href="https://phronesis-studio.com/en/engagements" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 mt-2 text-xs text-amber-400/80 hover:text-amber-400 transition-colors">
+                  <span>Learn more about this program</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                </a>
+                <a href="https://phronesis-studio.com/en/ahmed-ali-esl-partnership" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 mt-2 text-xs text-amber-400/80 hover:text-amber-400 transition-colors">
+                  <span>Learn more about the ESL Class Partnership</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                </a>
+              </div>
+
               {/* Founder & Education Consultant */}
               <div className="glass-card rounded-2xl p-5 md:p-6">
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-1 mb-2">
@@ -519,15 +560,7 @@ export default function Home() {
                   <span className="text-xs text-white/40 font-mono">Aug 2026 – Present</span>
                 </div>
                 <p className="text-sm text-white/50 mb-2">Studio of Phronesis</p>
-                <p className="text-sm text-white/60">Founded Studio of Phronesis as a practice grounded in philosophy and practical wisdom. Delivered an 8-module professional development program at Panglao Creative Learning and Interactive Center for Kids, Inc. (PCLICK, Inc.), Panglao, Bohol, Philippines (October to December 2026), grounded in Bloom&apos;s Taxonomy, Webb&apos;s DOK, Marzano&apos;s New Taxonomy, Understanding by Design, and Depth of Knowledge (2026), aligned to Philippine DepEd K to 3 standards. Each teacher produced a 16-point lesson plan, a cognitive depth audit, a five-question formative assessment with Plickers, and a final peer-reviewed classroom-ready lesson plan. At the same institution, the ESL Class Partnership extends this work into English language teaching, applying the Shining Steps Academic System (curriculum guides for each proficiency level, instructional materials, lesson plans, assessment tools, and a Digital Diagnostic Assessment platform for placement testing, level grouping, and progress monitoring) with the founder serving as the Center&apos;s Academic Partner.</p>
-                <a href="https://phronesis-studio.com/en/engagements" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 mt-2 text-xs text-amber-400/80 hover:text-amber-400 transition-colors">
-                  <span>Learn more about this program</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-                </a>
-                <a href="https://phronesis-studio.com/en/ahmed-ali-esl-partnership" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 mt-2 text-xs text-amber-400/80 hover:text-amber-400 transition-colors">
-                  <span>Learn more about the ESL Class Partnership</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-                </a>
+                <p className="text-sm text-white/60">Founded Studio of Phronesis as a practice grounded in philosophy and practical wisdom. The studio operates across educational consultation and on-site teacher training for institutions internationally, philosophical scholarship and public philosophy, and systems architecture, building production-grade software platforms for education.</p>
               </div>
 
               {/* Ain Al Khaleej */}
