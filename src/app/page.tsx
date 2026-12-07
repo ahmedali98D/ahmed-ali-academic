@@ -579,7 +579,7 @@ export default function Home() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-amber-400 mt-1 flex-shrink-0">·</span>
-                    <span>Promoted from Subject Teacher to Lead of the Non-Arabic Speaking Section in Term 2.</span>
+                    <span>Promoted from Subject Teacher to Lead of the English-medium Instruction Section in Term 2.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-amber-400 mt-1 flex-shrink-0">·</span>
